@@ -1,2 +1,2 @@
-{"name": "Pecunia", "short_name": "Pecunia", "lang": "de", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#a9dcea", "theme_color": "#a9d3df",
+{"name": "Pecunia", "short_name": "Pecunia", "lang": "de", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#ffc52e", "theme_color": "#ffc52e",
  "icons": [{"src": "icon-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}]}
